@@ -123,10 +123,11 @@ export default function PortfolioHome() {
                 <div className="relative">
                  <div className="w-48 h-48 md:w-56 md:h-56 bg-teal-500 rounded-full flex items-center justify-center overflow-hidden">
   <img 
-    src="/public/photo cv .jpeg" 
-    alt="Kenza RAIHAN" 
-    className="w-full h-full object-cover"
-  />
+  src="/photo-cv.jpeg" 
+  alt="Kenza RAIHAN"
+  className="w-full h-full object-cover"
+/>
+
 </div>
              <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 flex space-x-4 whitespace-nowrap z-20">
   
