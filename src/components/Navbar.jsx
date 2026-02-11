@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 
 // Icônes SVG
 const MenuIcon = () => (
@@ -20,6 +20,7 @@ const XIcon = () => (
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { pathname } = useLocation();
+  const navigate = useNavigate();
 
   // Classe pour le lien actif
   const linkClass = (path) =>
@@ -51,7 +52,10 @@ export default function Navbar() {
         </div>
 
         {/* Bouton Contact desktop */}
-        <button className="hidden md:block bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition">
+        <button 
+          onClick={() => navigate('/contact')}
+          className="hidden md:block bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition"
+        >
           Contact Me
         </button>
 
@@ -73,7 +77,13 @@ export default function Navbar() {
           <Link to="/projects" className="block text-gray-600 hover:text-gray-900">Projects</Link>
           <Link to="/experience" className="block text-gray-600 hover:text-gray-900">Experience</Link>
           <Link to="/contact" className="block text-gray-600 hover:text-gray-900">Contact</Link>
-          <button className="w-full bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition">
+          <button 
+            onClick={() => {
+              navigate('/contact');
+              setMobileMenuOpen(false);
+            }}
+            className="w-full bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition"
+          >
             Contact Me
           </button>
         </div>

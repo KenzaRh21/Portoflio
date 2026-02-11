@@ -10,13 +10,26 @@ export default function Footer() {
 
           {/* Center - Links */}
           <div className="flex gap-6 text-sm">
-            <a href="https://github.com/kenzaraihan" className="text-gray-600 hover:text-[#F4B41A] transition-colors">
+            <a 
+              href="https://github.com/KenzaRh21" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-[#F4B41A] transition-colors"
+            >
               GitHub
             </a>
-            <a href="https://linkedin.com/in/kenza-raihan" className="text-gray-600 hover:text-[#F4B41A] transition-colors">
+            <a 
+              href="https://www.linkedin.com/in/kenza-raihan-63231b269/" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-[#F4B41A] transition-colors"
+            >
               LinkedIn
             </a>
-            <a href="mailto:kenza.raihan@email.com" className="text-gray-600 hover:text-[#F4B41A] transition-colors">
+            <a 
+              href="mailto:raihankenza@gmail.com" 
+              className="text-gray-600 hover:text-[#F4B41A] transition-colors"
+            >
               Email
             </a>
           </div>

@@ -12,6 +12,7 @@ const ContactRow = ({ label, value, href, actionLabel }) => (
       <a 
         href={href} 
         target="_blank" 
+        rel="noopener noreferrer"
         className="inline-flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-lg text-sm font-bold hover:bg-teal-500 transition-colors"
       >
         <span>{actionLabel}</span>
@@ -22,6 +23,16 @@ const ContactRow = ({ label, value, href, actionLabel }) => (
 );
 
 export default function Contact() {
+  const handleDownloadCV = () => {
+    // Créer un lien temporaire pour télécharger le CV
+    const link = document.createElement('a');
+    link.href = '/CV RAIHAN kenza.pdf'; // Chemin vers votre CV dans le dossier public
+    link.download = 'CV_Kenza_Raihan_2026.pdf'; // Nom du fichier téléchargé
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <div className="min-h-screen bg-white py-24 px-6 relative">
       {/* Background : Fine technical grid */}
@@ -90,15 +101,17 @@ export default function Contact() {
               <p className="text-xl font-bold text-gray-900">Curriculum Vitae 2026</p>
               <p className="text-gray-500 text-sm mt-1">Format PDF - 2.4 MB</p>
             </div>
-            <button className="w-full md:w-auto bg-teal-500 text-black px-8 py-4 rounded-xl font-black hover:bg-teal-400 transition shadow-lg shadow-teal-500/20">
+            <button 
+              onClick={handleDownloadCV}
+              className="w-full md:w-auto bg-teal-500 text-black px-8 py-4 rounded-xl font-black hover:bg-teal-400 transition shadow-lg shadow-teal-500/20"
+            >
               DOWNLOAD CV
             </button>
           </div>
         </div>
 
-        
-
       </div>
     </div>
   );
 }
+

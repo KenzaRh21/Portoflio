@@ -45,7 +45,14 @@ const ExperienceItem = ({ year, company, role, description, skills, isLast }) =>
 export default function Experience() {
   const experiences = [
     {
-      year: "2025 (ACTUEL)",
+  year: "2025-2026 (actuel)",
+  role: "Développeuse IA & Intégration ERP",
+  company: "Projet de Fin d'Études",
+  description: "Développement de modules IA pour l'ERP Dolibarr : assistant conversationnel, analyse prédictive (CA, scoring clients), automatisation intelligente. Architecture FastAPI avec modèles ML/LLM intégrés au cœur de l'ERP.",
+  skills: ["Python", "FastAPI", "Machine Learning", "Dolibarr ERP", "LLM", "API Design"]
+},
+    {
+      year: "2025 ",
       role: "Développeuse Mobile Flutter",
       company: "AGO IT Solutions",
       description: "Responsable de l'extension mobile de l'ERP Softigo. Travail intensif sur la synchronisation des données CRM et l'optimisation des requêtes API pour les utilisateurs en mobilité. Collaboration étroite avec l'équipe backend pour l'intégration de nouvelles fonctionnalités.",

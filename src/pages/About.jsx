@@ -93,7 +93,7 @@ export default function AboutPage() {
             {/* Conteneur de l'image */}
             <div className="relative w-72 h-80 rounded-2xl overflow-hidden shadow-2xl transition-all duration-500">
               <img
-                src="/public/photo cv .jpeg"
+                src="/photo-cv.jpeg"  
                 alt="Kenza RAIHAN Portrait"
                 className="w-full h-full object-cover"
               />
